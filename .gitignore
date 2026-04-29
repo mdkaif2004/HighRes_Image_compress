@@ -4,5 +4,6 @@ img/*
 
 !input_folder/.gitkeep
 !output_folder/.gitkeep
+!img/.gitkeep
 
 .DS_Store
