@@ -1,0 +1,8 @@
+input_folder/*
+output_folder/*
+img/*
+
+!input_folder/.gitkeep
+!output_folder/.gitkeep
+
+.DS_Store

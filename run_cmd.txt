@@ -1,0 +1,28 @@
+open terminal in this folder that contains the code and image folder
+
+
+pip install pillow
+
+(SUPPORTED_EXTS = {'.jpg', '.jpeg', '.png', '.webp', '.bmp', '.tif', '.tiff'})
+(change the name as per input and output)
+
+------for 1mb image_compressor------
+# for singel image
+python image_compressor.py input.jpg output.jpg
+
+
+# for all image in folder
+python image_compressor.py input_folder output_folder
+
+
+------for higher image_compressor------
+# Single image
+python image_to_10_30kb.py input.png output.jpg
+
+# Folder (batch)
+python img_to_10_30kb.py input_folder output_folder
+
+
+
+python3 new.py input_folder output_folder
+
